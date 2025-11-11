@@ -1,0 +1,39 @@
+# Environment variables
+.env
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Telegram sessions
+sessions/
+*.session
+*.session-journal
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Temp files
+temp/
+*.tmp
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.dockerignore
+

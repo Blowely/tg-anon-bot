@@ -1,0 +1,33 @@
+{
+  "name": "tg-anon-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for anonymous story viewing",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f bot",
+    "migrate": "ts-node src/database/migrate.ts"
+  },
+  "keywords": ["telegram", "bot", "stories", "anonymous"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "grammy": "^1.30.0",
+    "telegram": "^2.25.15",
+    "pg": "^8.13.1",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "@types/pg": "^8.11.10",
+    "typescript": "^5.7.2",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0"
+  }
+}
+
